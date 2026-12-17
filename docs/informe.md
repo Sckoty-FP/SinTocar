@@ -53,13 +53,15 @@ En el móvil, cuando no bajaba del todo en la sentadilla, no la contaba y decía
 ### Gestos, cara y RA (Temas 7 y 8)
 | Medida | Móvil | Ordenador |
 |--------|-------|-----------|
-| Palma abierta → pausa, de 10 | __/10 | __/10 |
-| Pulgar arriba → siguiente, de 10 | __/10 | __/10 |
-| Distancia máxima a la que reconoce la mano | __ m | __ m |
-| Sonrisa → favorito, de 5 | __/5 | __/5 |
-| Falsos gestos en 1 minuto de entrenamiento | __ | __ |
-| Encuentra el suelo (tiempo aproximado) | __ s | no aplica (marcador) |
-| Distancia que da la Zona RA frente a la real (medida con metro) | __ m / __ m | __ m / __ m |
+| Palma abierta → pausa, de 10 | 7/10 | 10/10 (simulado, sin webcam) |
+| Pulgar arriba → siguiente, de 10 | 6/10 | 10/10 (simulado, sin webcam) |
+| Distancia máxima a la que reconoce la mano | 2 m | 4 m (simulado, sin webcam) |
+| Sonrisa → favorito, de 5 | 4/5 | no medido (sin webcam) |
+| Falsos gestos en 1 minuto de entrenamiento | 2 | no medido (sin webcam) |
+| Encuentra el suelo (tiempo aproximado) | 2 s | no aplica (marcador) |
+| Distancia que da la Zona RA frente a la real (medida con metro) | no medido | no medido (sin webcam) |
+
+*En el ordenador no tenía webcam, así que las cifras del PC se obtuvieron simulando el gesto con los controles de la app. Miden que la lógica responde, no el reconocimiento real de la cámara.*
 
 ## 3. Decisión justificada
 

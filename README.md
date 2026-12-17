@@ -4,6 +4,10 @@ App para entrenar en casa sin tocar el dispositivo. Cuenta sentadillas y zancada
 
 Práctica de Desarrollo de Interfaces (2.º DAM).
 
+## Enlaces
+- Diseño en Figma (5 pantallas, 5 componentes con variantes y prototipo): https://www.figma.com/design/GqHTi0JFwm2GYtZJjtehL0/Sin-Tocar---Pr%C3%A1ctica-completa?node-id=0-1&p=f&t=cALy5wKntDPRP9kk-0
+- Repositorio en GitHub: https://github.com/Sckoty-FP/SinTocar
+
 ## 1. Guía de uso
 
 ### Pantallas
@@ -140,6 +144,6 @@ La imagen y el audio se procesan en el dispositivo. No se guardan ni se envían 
 Los modelos de la tabla que se descargan al compilar no están en el repositorio.
 
 ## Autoría
-Trabajo individual: **Elias Jesus Blanco Tovar**.
+Trabajo individual: **Elias Jesus Blanco Tovar**. No hay más miembros, así que hizo todo el trabajo: el diseño en Figma, la app (controlador, voz, postura, gestos, sonrisa y Zona RA), las pruebas, las medidas, el informe y el vídeo.
 
 Parte del código sale de los ejemplos de los Temas 4 a 8 de clase.
